@@ -1,0 +1,14 @@
+feature,AUC girawat
+payment_method,0.245
+grand_total,0.0738
+total_discount,0.0557
+has_commission_code,0.0089
+max_item_price,0.0084
+items_value,0.0045
+main_category,0.0037
+n_items,0.0003
+total_qty,0.0001
+n_categories,0.0001
+has_discount,0.0
+has_zero_price_item,-0.0
+weekday,-0.0009

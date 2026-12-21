@@ -1,0 +1,65 @@
+{
+  "model": "HistGradientBoostingClassifier",
+  "features": [
+    "items_value",
+    "total_discount",
+    "max_item_price",
+    "grand_total",
+    "total_qty",
+    "n_items",
+    "n_categories",
+    "has_discount",
+    "has_commission_code",
+    "has_zero_price_item",
+    "payment_method",
+    "main_category",
+    "weekday"
+  ],
+  "categorical_features": [
+    "payment_method",
+    "main_category",
+    "weekday"
+  ],
+  "default_threshold": 0.5,
+  "sklearn_version": "1.6.1",
+  "pandas_version": "2.2.3",
+  "train_period": "2016-07 to 2018-03",
+  "test_period": "2018-04 to 2018-08",
+  "train_orders": 356124,
+  "test_orders": 52508,
+  "test_cancel_rate_pct": 46.2,
+  "results": {
+    "Qaida 2 (online = cancel)": {
+      "Accuracy %": 73.0,
+      "Precision %": 64.5,
+      "Recall %": 92.6,
+      "AUC": 0.743,
+      "Pakde": 22462.0,
+      "Ghalat alarm": 12389.0
+    },
+    "Model 1 (Logistic Regression)": {
+      "Accuracy %": 76.7,
+      "Precision %": 75.4,
+      "Recall %": 73.6,
+      "AUC": 0.846,
+      "Pakde": 17863.0,
+      "Ghalat alarm": 5831.0
+    },
+    "Model 2 (Gradient Boosting)": {
+      "Accuracy %": 77.4,
+      "Precision %": 74.4,
+      "Recall %": 78.0,
+      "AUC": 0.857,
+      "Pakde": 18942.0,
+      "Ghalat alarm": 6517.0
+    },
+    "Model 2 bina grand_total": {
+      "Accuracy %": 77.5,
+      "Precision %": 74.5,
+      "Recall %": 78.1,
+      "AUC": 0.857,
+      "Pakde": 18953.0,
+      "Ghalat alarm": 6475.0
+    }
+  }
+}
